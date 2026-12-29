@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="764" viewBox="0 0 1230 764" role="img">
+  <title>Vale das Agulhas</title>
+  <desc>North up. Numbered stops and first positive test path. Heights in metres. Overlapping floors may obscure one another.</desc>
+  <defs>
+    <pattern id="steps" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0h6" stroke="#725f47" stroke-width="2"/></pattern>
+    <pattern id="across" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0v6" stroke="#725f47" stroke-width="2"/></pattern>
+  </defs>
+  <path fill="#fbf6e9" d="M0 0h1230v764H0z"/>
+  <path fill="#132e38" d="M888 0h342v764H888z"/>
+  <g font-family="system-ui,'PingFang SC',sans-serif">
+  <text x="39" y="47" font-size="26" font-weight="700" fill="#163940">Vale das Agulhas</text>
+  <g fill="#1a4047" text-anchor="middle"><text x="841" y="30" font-size="14" font-weight="700">N</text><path d="M841 36l-7 25 7-6 7 6z"/></g>
+  <text x="920" y="44" font-size="16" fill="#bcded0" letter-spacing="2">STOPS</text>
+  <text x="1196" y="44" text-anchor="end" font-size="15" fill="#bcded0">Y / m</text>
+<g><title>Clareira da vigia · 0m</title>
+<rect x="52.75" y="91.5" width="786.5" height="605" fill="#cadce8" stroke="#9d927c" stroke-width="1"/>
+</g>
+<polyline points="446,619.36 446,152 446,679.86" fill="none" stroke="#fff8dc" stroke-width="8" stroke-linejoin="round"/>
+      <polyline points="446,619.36 446,152 446,679.86" fill="none" stroke="#b3462c" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="9 4"/>
+      <text x="852" y="733" fill="#9d3a26" font-size="14" text-anchor="end">ROUTE 1 · X / Z</text>
+<path d="M39 725v8h30.25v-8" stroke="#1a4047" stroke-width="2" fill="none"/><text x="79.25" y="734" font-size="14" fill="#1a4047">1 m</text>
+<circle cx="446" cy="619.36" r="14" fill="#a9341d" stroke="#fff8dc" stroke-width="2"/>
+      <text x="446" y="624.36" fill="white" text-anchor="middle" font-size="14" font-weight="700">1</text>
+      <text x="920" y="88" fill="#efaa6a" font-weight="600" font-size="15">01</text>
+      <text x="957" y="88" fill="#ffcf93" font-size="17"><title>Arco sul</title>Arco sul</text>
+      <text x="1196" y="88" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="446" cy="679.86" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="446" y="684.86" fill="white" text-anchor="middle" font-size="14" font-weight="700">2</text>
+      <text x="920" y="129" fill="#efaa6a" font-weight="600" font-size="15">02</text>
+      <text x="957" y="129" fill="#eaf0db" font-size="17"><title>Retorno</title>Retorno</text>
+      <text x="1196" y="129" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="446" cy="152" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="446" y="157" fill="white" text-anchor="middle" font-size="14" font-weight="700">3</text>
+      <text x="920" y="170" fill="#efaa6a" font-weight="600" font-size="15">03</text>
+      <text x="957" y="170" fill="#eaf0db" font-size="17"><title>Vigia</title>Vigia</text>
+      <text x="1196" y="170" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="113.25" cy="394" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="113.25" y="399" fill="white" text-anchor="middle" font-size="14" font-weight="700">4</text>
+      <text x="920" y="211" fill="#efaa6a" font-weight="600" font-size="15">04</text>
+      <text x="957" y="211" fill="#eaf0db" font-size="17"><title>Oeste</title>Oeste</text>
+      <text x="1196" y="211" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="778.75" cy="394" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="778.75" y="399" fill="white" text-anchor="middle" font-size="14" font-weight="700">5</text>
+      <text x="920" y="252" fill="#efaa6a" font-weight="600" font-size="15">05</text>
+      <text x="957" y="252" fill="#eaf0db" font-size="17"><title>Leste</title>Leste</text>
+      <text x="1196" y="252" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<text x="920" y="734" fill="#90b8b4" font-size="14">HD-2D  /  WORLD BUILDER</text></g></svg>
