@@ -18,5 +18,6 @@ Há imagens do final da história em `02-retratos`, `05-ilustracoes`, `10-vitral
 | `10-vitral` | vitral da tela de Glifos | GPT Image; espada e forma final por código |
 | `11-videos` | abertura, luta com a Nyxariel, teste da greatsword e capa. `geracao-...` é o vídeo como veio; os outros são cortes e montagens | Kling |
 | `12-tentativas-nao-usadas` | versões que não entraram no jogo | Nano Banana 3, GPT Image e código |
+| `13-mapas-de-cidades` | mapas de conceito das 58 cidades de Cinéria, um arquivo por cidade; créditos na pasta | desenhados por código, sem gerador de imagem |
 
 Os arquivos gerados estão no tamanho original, sem recompressão. Muitos trazem a marca de origem da IA (Content Credentials) nos metadados.
