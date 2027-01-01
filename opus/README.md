@@ -1,6 +1,8 @@
 # Frost Tatics: opus 5.6 edition, imagens e vídeos
 
-Tudo aqui foi gerado por IA a partir das personagens de Ninaji, ou saiu dessas gerações por código (recorte, pixel, peças animadas). O jogo está em https://github.com/Ninaji/Frosty-tatics-opus-edition e não carrega nada desta pasta.
+Quase tudo aqui foi gerado por IA a partir das folhas de personagem enviadas por Ninaji, ou saiu dessas gerações por código (recorte, pixel, peças animadas). O jogo está em https://github.com/Ninaji/Frosty-tatics-opus-edition e não carrega nada desta pasta.
+
+A Claudia e a Baleia são baseadas no design de personagens (Claude e DeepSeek) de [ZipZipPipe (胖次狐)](https://space.bilibili.com/4168597), licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Foram modificadas: geradas por IA a partir do design, passadas para pixel art e animadas. As imagens e os vídeos desta pasta em que elas aparecem seguem a mesma licença, na parte que vem do design delas: crédito, mesma licença e sem uso comercial. A licença não vale para a Frosty, o Vorthrax nem para o resto. O crédito não quer dizer que ZipZipPipe participou do jogo ou o aprova.
 
 Há imagens do final da história em `02-retratos`, `05-ilustracoes`, `10-vitral` e nas pastas com `forma-final` no nome.
 
